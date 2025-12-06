@@ -1,0 +1,15 @@
+vendor_name = ModelSim
+source_file = 1, H:/Projects/bt_fsm/bai4/bai4.bdf
+source_file = 1, H:/Projects/bt_fsm/bai4/Waveform.vwf
+source_file = 1, H:/Projects/bt_fsm/bai4/db/bai4.cbx.xml
+design_name = bai4
+instance = comp, \Clock~I , Clock, bai4, 1
+instance = comp, \Clock~clkctrl , Clock~clkctrl, bai4, 1
+instance = comp, \Xmoore~I , Xmoore, bai4, 1
+instance = comp, \inst~0 , inst~0, bai4, 1
+instance = comp, \inst1~0 , inst1~0, bai4, 1
+instance = comp, \Xmealy~I , Xmealy, bai4, 1
+instance = comp, \inst7~0 , inst7~0, bai4, 1
+instance = comp, \inst2~0 , inst2~0, bai4, 1
+instance = comp, \Zmoore~I , Zmoore, bai4, 1
+instance = comp, \Zmealy~I , Zmealy, bai4, 1
